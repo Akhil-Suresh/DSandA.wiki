@@ -1,0 +1,19 @@
+# Trees
+Linked list and tree are all almost similar in structure. 
+
+Binary Tree, Binary Search Tree, Heap, Trie, Binary Heap, Balanced BST, AVL Tree, Red Black Tree, Priority Queue,...
+
+There are many variants of tree, But deep down everything is just a simple alteration of basic tree implementation.
+
+## Binary Tree
+Binay tree is something likely seen before with some few rules, Each nodes can have only 1,0,2 nodes. each child have only one parent.
+Each node represent a certain state.
+
+Perfect Binary tree and Full binary tree
+* No of binay tree just doubles.
+
+```go
+package main
+func main() {}
+```
+## Binary Search Tree
