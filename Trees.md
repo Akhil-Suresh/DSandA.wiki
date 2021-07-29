@@ -1,4 +1,3 @@
-# Trees
 Linked list and tree are all almost similar in structure. 
 
 Binary Tree, Binary Search Tree, Heap, Trie, Binary Heap, Balanced BST, AVL Tree, Red Black Tree, Priority Queue,...
